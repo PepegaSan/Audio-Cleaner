@@ -1,0 +1,8 @@
+# Minimal build: stdlib + tkinter only; ffmpeg on PATH.
+
+# Optional for audio_clean_plus.py:
+# opencv-python
+# tkinterdnd2
+
+# Optional for DeepFilter denoise (see deepfilter_bridge.py):
+# deepfilternet

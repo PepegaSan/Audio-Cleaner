@@ -1,0 +1,10 @@
+window_state.json
+window_state_minimal.json
+window_state_plus.json
+preview_plus.json
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.idea/
+.vscode/
