@@ -29,4 +29,4 @@ Window layout is stored in local `window_state*.json` files (ignored by git).
 
 ## License
 
-MIT — see `DeepFilterNet_LICENSE.txt` / `third_party/` for third-party notices if you ship DeepFilter binaries.
+This project is licensed under [MIT + NO CLAUDE (MITNC-1.0)](LICENSE). If you ship DeepFilter binaries, see `DeepFilterNet_LICENSE.txt` and `third_party/` for their separate terms.
